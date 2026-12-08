@@ -83,19 +83,6 @@ Scientific research project focused on 2D mapping for autonomous mobile robots u
 - Artificial Intelligence
 - Engineering and Innovation
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=b4rbos4x&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=b4rbos4x&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=b4rbos4x&theme=tokyo-night&hide_border=true"/>
-
-</div>
 
 ---
 
