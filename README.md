@@ -1,5 +1,3 @@
-# <div align="center">Gustavo Barbosa</div>
-
 <div align="center">
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:081B35,100:087E9E&height=200&section=header&text=Gustavo%20Barbosa&fontSize=42&fontColor=FFFFFF&desc=Engineering%20%7C%20Robotics%20%7C%20Technology&descSize=16&descAlignY=75)
