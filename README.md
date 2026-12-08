@@ -70,12 +70,4 @@ Scientific research project focused on 2D mapping for autonomous mobile robots u
 
 [![Repository](https://img.shields.io/badge/View%20Project-LIROS-0891B2?style=for-the-badge&logo=github)](https://github.com/b4rbos4x/LIDAR)
 
----
-
-<div align="center">
-
-**Engineering • Innovation • Continuous Learning**
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:081B35,100:087E9E&height=100&section=footer)
-
 </div>
