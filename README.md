@@ -72,30 +72,6 @@ Scientific research project focused on 2D mapping for autonomous mobile robots u
 
 ---
 
-## 🔬 Research Interests
-
-- Mobile Robotics
-- Autonomous Navigation
-- Simultaneous Localization and Mapping
-- Embedded Systems
-- Industrial Automation
-- Control Systems
-- Artificial Intelligence
-- Engineering and Innovation
-
-
----
-
-## 🎯 Currently Learning
-
-- Advanced ROS 2
-- Autonomous Navigation with Nav2
-- Embedded Software Development
-- Software Engineering
-- DevOps and Continuous Integration
-
----
-
 <div align="center">
 
 **Engineering • Innovation • Continuous Learning**
